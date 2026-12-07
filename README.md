@@ -9,4 +9,4 @@ I design and build reliable, well-architected software systems. My expertise is 
 
 ### 📊 My 2026
 
-[![@JonahLargen's GitHub Wrapped 2026](https://git-wrapped.com/api/github/wrapped-card?username=JonahLargen&theme=0)](https://git-wrapped.com/2026/JonahLargen)
+[![@JonahLargen's GitHub Wrapped 2026](./assets/github-wrapped-2026.png)](https://git-wrapped.com/2026/JonahLargen)
